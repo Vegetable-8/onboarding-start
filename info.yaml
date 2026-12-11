@@ -1,12 +1,22 @@
-# info.yaml  
-title: "ASIC Onboarding Project - Connie"  
-author: "Connie"  
-description: "SPI-controlled PWM peripheral for Tiny Tapeout."  
-top_module: "tt_um_uwasic_onboarding_connie"  # Match your top module name  
-source_files:  
-  - "spi peripheral"
-  - pwm_peripheral.v  
-  - project.v
+# Tiny Tapeout project information
+project:
+  title:        "ASIC Onboarding Project - Connie"
+  author:       "Connie"
+  discord:      ""
+  description:  "SPI-controlled PWM peripheral for Tiny Tapeout."
+  language:     "Verilog"
+  clock_hz:     10000000  # 10 MHz (matches the 100 ns clock in test/test.py)
+
+  # How many tiles your design occupies? A single tile is about 167x108 uM.
+  tiles: "1x1"
+
+  top_module:  "tt_um_uwasic_onboarding_connie"
+
+  # Source files must be in ./src, one per line. Add "spi_peripheral.v" here
+  # (and to PROJECT_SOURCES in test/Makefile) once you've written it.
+  source_files:
+    - "project.v"
+    - "pwm_peripheral.v"
 
 # NOT REQUIRED
 pinout:
